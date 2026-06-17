@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Autofill</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Job Autofill</h1>
+      <p>Save your details once, fill application forms in one click.</p>
+    </header>
+
+    <section class="actions">
+      <button id="fill-btn" type="button" class="primary">Fill This Page</button>
+      <button id="save-btn" type="button">Save Profile</button>
+    </section>
+
+    <section class="options">
+      <label class="checkbox">
+        <input id="overwrite-existing" type="checkbox" />
+        Overwrite fields that already have values
+      </label>
+    </section>
+
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <form id="profile-form" class="profile-form"></form>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
